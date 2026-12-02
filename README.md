@@ -28,6 +28,7 @@ přidávají, ty starší zůstávají beze změny.
 | 8 | `lekce08-seznamy-a-n-tice/` | seznamy, metody seznamů, n-tice, rozbalování |
 | 9 | `lekce09-slovniky/` | slovníky, počítání a skupiny, záznamy |
 | 10 | `lekce10-procvicovani/` | seznam seznamů, projekty Kino a Násobilka |
+| 11 | `lekce11-tridy/` | třída a instance, `__init__`, metody a `self`, `__str__`, zapouzdření |
 
 
 Další lekce přibývají v průběhu kurzu.
