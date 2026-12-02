@@ -30,9 +30,11 @@ sporeni = SporiciUcet("Anna", 10000)
 #   1. Podívá se do třídy objektu, do SporiciUcet. Je tam vloz? Není.
 #   2. Podívá se do rodiče, do Ucet. Tam vloz je, tak ji zavolá.
 #
+#         ──────────────────────────────────────────
 #         Ucet               __init__, __str__, vloz
 #           ↑
 #         SporiciUcet        pripis_urok
+#         ──────────────────────────────────────────
 #
 # Šipka ukazuje od potomka k rodiči, stejným směrem Python hledá.
 # Metody se nikam nekopírují. Jsou pořád jen ve třídě Ucet a Python je
@@ -76,8 +78,10 @@ print(isinstance(bezny, SporiciUcet))       # False
 # nenašel ho a našel ho až v object. Ten o účtu nic neví, a tak vypíše
 # aspoň třídu a adresu v paměti.
 #
+#         ──────────────────────────────────────────────────────────
 #         object             __str__ a další, které umí každý objekt
 #           ↑
 #         Ucet               __init__, __str__, vloz
 #           ↑
 #         SporiciUcet        pripis_urok
+#         ──────────────────────────────────────────────────────────

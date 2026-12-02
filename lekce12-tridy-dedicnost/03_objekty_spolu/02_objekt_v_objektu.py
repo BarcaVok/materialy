@@ -69,19 +69,23 @@ banka.zaloz(SporiciUcet("Petra", 10000))
 banka.zaloz(Ucet("Jana", 10))
 
 print(banka)
-# Banka Pyladies
-#   Účet Anna: 3000 Kč
-#   Účet Petra: 10000 Kč
-#   Účet Jana: 10 Kč
-# Celkem: 13010 Kč
+#     ──────────────────────
+#     Banka Pyladies
+#       Účet Anna: 3000 Kč
+#       Účet Petra: 10000 Kč
+#       Účet Jana: 10 Kč
+#     Celkem: 13010 Kč
+#     ──────────────────────
 
 banka.uzaverka()
 print(banka)
-# Banka Pyladies
-#   Účet Anna: 2970 Kč
-#   Účet Petra: 10200 Kč
-#   Účet Jana: 10 Kč
-# Celkem: 13180 Kč
+#     ──────────────────────
+#     Banka Pyladies
+#       Účet Anna: 2970 Kč
+#       Účet Petra: 10200 Kč
+#       Účet Jana: 10 Kč
+#     Celkem: 13180 Kč
+#     ──────────────────────
 
 # Banka.uzaverka jen projde svoje účty a každému řekne „udělej
 # uzávěrku“. Co přesně se stane, ví každý účet sám. Banka se o druhy

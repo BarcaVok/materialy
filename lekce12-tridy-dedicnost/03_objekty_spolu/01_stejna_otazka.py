@@ -54,10 +54,12 @@ for ucet in ucty:
         ucet.vyber(30)
     print(ucet)
 
-# Účet Anna: 2970 Kč
-# Účet Anna: 10200 Kč
-# Dětský účet je zadarmo.
-# Účet Tomáš: 800 Kč
+#     ───────────────────────
+#     Účet Anna: 2970 Kč
+#     Účet Anna: 10200 Kč
+#     Dětský účet je zadarmo.
+#     Účet Tomáš: 800 Kč
+#     ───────────────────────
 #
 # Funguje to, ale:
 #
@@ -124,10 +126,12 @@ for ucet in ucty:
     co_se_stalo = ucet.uzaverka()
     print(f"{ucet} ({co_se_stalo})")
 
-# Účet Anna: 2970 Kč (poplatek 30 Kč)
-# Účet Anna: 10200 Kč (úrok 200 Kč)
-# Účet Tomáš: 800 Kč (zadarmo)
-# Účet Jana: 10 Kč (na poplatek nezbylo, banka ho odpustila)
+#     ──────────────────────────────────────────────────────────
+#     Účet Anna: 2970 Kč (poplatek 30 Kč)
+#     Účet Anna: 10200 Kč (úrok 200 Kč)
+#     Účet Tomáš: 800 Kč (zadarmo)
+#     Účet Jana: 10 Kč (na poplatek nezbylo, banka ho odpustila)
+#     ──────────────────────────────────────────────────────────
 
 # Cyklus teď neví a nemusí vědět, jaké druhy účtů v seznamu jsou.
 # Každý objekt zavolá svou uzaverka, protože Python hledá metodu od

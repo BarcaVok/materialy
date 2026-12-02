@@ -60,11 +60,13 @@ rex = Pes("Rex")
 vypis_druhy(ben)
 vypis_druhy(rex)
 
+#         ─────────────────────────────
 #         Zviratko       __init__, snez
 #           ↑
 #         Pes            zastekej
 #           ↑
 #         Ovcak          zazen
+#         ─────────────────────────────
 #
 # ben.snez hledá Python nejdřív v Ovcak, pak v Pes a nakonec
 # ve Zviratko, kde ji najde. Ovčák je pes i zvířátko, ale obyčejný pes

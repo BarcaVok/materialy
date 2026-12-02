@@ -32,10 +32,12 @@ rex.snez("kost")            # Rex: Mňam, kost mi chutná.
 micka.zamnoukej()           # Micka: Mňau!
 rex.zastekej()              # Rex: Haf!
 
-#         Zviratko           __init__, snez
-#          ↑      ↑
-#    Kotatko      Stenatko
-#    zamnoukej    zastekej
+#      ──────────────────────────────────────
+#           Zviratko           __init__, snez
+#            ↑      ↑
+#      Kotatko      Stenatko
+#      zamnoukej    zastekej
+#      ──────────────────────────────────────
 #
 # Kotatko a Stenatko jsou sourozenci. Oba dědí od třídy Zviratko, ale
 # navzájem od sebe nic nemají. Štěně mňoukat neumí:
