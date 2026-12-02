@@ -23,17 +23,7 @@ print(misto.upper())        # KINO
 # Třída je jako formulář na založení účtu v bance. Říká, jaké kolonky
 # účet má (majitel, zůstatek) a co s ním jde dělat (vložit, vybrat).
 # Formulář je jen jeden. Vyplněných formulářů, tedy účtů, může být,
-# kolik chceš, a v každém jsou jiné údaje:
-#
-#        třída Ucet             instance
-#     ┌──────────────┐      ┌─────────────────┐
-#     │ majitel      │ ───▶ │ majitel: Anna   │
-#     │ zustatek     │      │ zustatek: 1000  │
-#     │              │      └─────────────────┘
-#     │ vloz()       │      ┌─────────────────┐
-#     │ vyber()      │ ───▶ │ majitel: Petra  │
-#     └──────────────┘      │ zustatek: 250   │
-#                           └─────────────────┘
+# kolik chceš, a v každém jsou jiné údaje.
 #
 # (Ukazuje to obrázek trida_a_instance.png.)
 
