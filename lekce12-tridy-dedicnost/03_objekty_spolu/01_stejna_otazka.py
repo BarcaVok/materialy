@@ -138,6 +138,8 @@ for ucet in ucty:
 # třídy objektu. Když banka přidá nový druh účtu, napíše mu uzaverka
 # a tenhle cyklus se nezmění.
 #
+# (Ukazuje to obrázek stejna_otazka.png.)
+#
 # Tomu se říká polymorfismus: stejné volání, a každý objekt udělá to
 # svoje. Viděla jsi ho už dřív. len("ahoj") i len([1, 2, 3]) je stejná
 # otázka a text i seznam na ni odpoví po svém.
