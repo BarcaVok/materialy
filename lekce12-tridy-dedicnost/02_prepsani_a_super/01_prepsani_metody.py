@@ -79,12 +79,6 @@ print(tomas)                # Účet Tomáš: 1700 Kč
 # Tam muze_vybrat je, tak zavolá tu. Na to, že vyber je napsaná
 # v rodiči, nezáleží. Rozhoduje, čím je objekt před tečkou.
 #
-#     ────────────────────────────────────────────
-#     tomas.vyber(800)
-#       → vyber:        DetskyUcet nemá, Ucet má
-#       → muze_vybrat:  DetskyUcet má, vezme se ta
-#     ────────────────────────────────────────────
-#
 # (Ukazuje to obrázek kde_python_hleda.png.)
 
 

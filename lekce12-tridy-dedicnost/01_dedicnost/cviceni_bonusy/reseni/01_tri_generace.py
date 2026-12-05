@@ -20,7 +20,7 @@
 #      Ben je Zviratko: True, Pes: True, Ovcak: True
 #      Rex je Zviratko: True, Pes: True, Ovcak: False
 #
-#    Nakresli si strom tříd jako v souboru 02_kde_python_hleda.py.
+#    Nakresli si strom tříd jako ve výkladu „Kde Python hledá metodu“.
 #    Ve kterých třídách Python postupně hledá metodu snez, když ji
 #    zavoláš na Benovi? Odpověz komentářem pod kódem.
 
