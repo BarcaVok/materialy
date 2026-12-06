@@ -75,6 +75,8 @@ petra.vypis()           # Petra: 250 Kč
 
 # Změnil se jen Annin účet. Metoda vloz změnila atribut zustatek
 # objektu před tečkou a ostatních účtů se nedotkla.
+#
+# (Ukazuje to obrázek self_pred_teckou.png.)
 
 
 # Metoda může taky vracet výsledek, stejně jako funkce z lekce 5.

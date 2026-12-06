@@ -87,5 +87,7 @@ predstaveni(Sal(3, 5))
 # o písmenko. Kdo sál používá, pracuje jen s jeho metodami. Proto jde
 # vnitřek třídy přepsat, aniž by se rozbil zbytek programu.
 #
+# (Ukazuje to obrázek zapouzdreni.png.)
+#
 # Druhá verze je zjednodušená: nehlídá, jestli řada a místo v sále
 # vůbec existují, a rady ani mist si neukládá.
