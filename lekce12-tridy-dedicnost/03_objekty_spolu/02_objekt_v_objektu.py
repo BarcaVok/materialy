@@ -115,3 +115,5 @@ print(banka.celkem())               # 13680
 # Když si nejsi jistá, které použít, zkus větu. „Spořicí účet je
 # účet“ zní dobře. „Banka je účet“ nedává smysl, ale „banka má účty“
 # ano.
+#
+# (Ukazuje to obrázek je_nebo_ma.png.)
