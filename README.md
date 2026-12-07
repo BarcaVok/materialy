@@ -29,6 +29,7 @@ přidávají, ty starší zůstávají beze změny.
 | 9 | `lekce09-slovniky/` | slovníky, počítání a skupiny, záznamy |
 | 10 | `lekce10-procvicovani/` | seznam seznamů, projekty Kino a Násobilka |
 | 11 | `lekce11-tridy/` | třída a instance, `__init__`, metody a `self`, `__str__`, zapouzdření |
+| 12 | `lekce12-tridy-dedicnost/` | dědičnost, přepsání metody, `super()`, polymorfismus, objekt v objektu |
 
 
 Další lekce přibývají v průběhu kurzu.
