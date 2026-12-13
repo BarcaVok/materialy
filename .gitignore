@@ -1,2 +1,9 @@
 .idea
 __pycache__/
+
+# Soubory, které vytvoří programy z lekce 13
+lekce13-vyjimky-a-data/**/nakup_na_tri_dny.txt
+lekce13-vyjimky-a-data/**/nakup_cisla.txt
+lekce13-vyjimky-a-data/**/kniha_navstev.txt
+lekce13-vyjimky-a-data/**/zprava.txt
+lekce13-vyjimky-a-data/**/kategorie.csv
