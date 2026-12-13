@@ -1,5 +1,5 @@
-# Řešení bonusu 2 – CSV
-# Tvoje řešení může vypadat jinak, a to je v pořádku.
+# Bonus 3 – CSV
+# Doplň kód pod zadání a soubor spusť (Run).
 
 # Vedle programu leží vypis.csv a funkce nacti_vypis je hotová, jako
 #    v cvičeních.
@@ -66,19 +66,3 @@ class Ucet:
             return False
         self.zustatek -= castka
         return True
-
-ucet = Ucet("Já", 15000)
-
-for radek in vypis:
-    castka = radek["castka"]
-    if castka > 0:
-        ucet.vloz(castka)
-    elif not ucet.vyber(-castka):
-        print(f"Neprošlo: {radek['datum']} {radek['popis']}, {-castka} Kč")
-
-print(ucet)
-
-# Nájem 5. ledna spolkl skoro celých 15000 Kč a výplata přišla až
-# 15. ledna. Na výdaje mezi tím na účtu nebylo. Neprošlé výdaje
-# (550 + 1286 + 180 = 2016 Kč) se neodečetly, proto je zůstatek o tolik
-# vyšší než 15000 + 52559.

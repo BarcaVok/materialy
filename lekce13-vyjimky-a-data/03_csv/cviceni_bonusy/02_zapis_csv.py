@@ -1,4 +1,4 @@
-# Bonus 1 – CSV
+# Bonus 2 – CSV
 # Doplň kód pod zadání a soubor spusť (Run).
 
 # Vedle programu leží vypis.csv a funkce nacti_vypis je hotová, jako

@@ -1,22 +1,19 @@
-# Cvičení 4 – CSV
+# Cvičení 5 – CSV
 # Doplň kód pod zadání a soubor spusť (Run).
 
 # Vedle programu leží vypis.csv, stejný výpis jako ve výkladu. Funkce
 #    nacti_vypis je hotová a dva řádky o přeskočených částkách vypíše
 #    sama. Výdaje jsou záporné, příjmy kladné.
 #
-#    Postav tabulku výdajů měsíc → kategorie → součet jako v souboru
-#    05_tabulka.py. Pak u každé kategorie spočítej, o kolik se výdaje
-#    změnily mezi lednem a březnem, a najdi kategorii, která narostla
-#    nejvíc:
+#    Vymysli si vlastní otázku na výpis a odpověz na ni programem.
+#    Nápady:
 #
-#      jídlo: +376 Kč
-#      bydlení: +0 Kč
-#      doprava: +280 Kč
-#      zábava: +1370 Kč
-#      Nejvíc narostla zábava.
+#    - Za co přesně padly peníze v kategorii zábava?
+#    - Kolik stála doprava, kdyby se jezdilo jen s Lítačkou, bez taxi?
+#    - Který den v měsíci se utrácí nejvíc?
 #
-#    Znaménko + před číslem napíše f-string {rozdil:+}.
+#    Na začátek napiš otázku do komentáře. Výsledek vypiš tak, aby mu
+#    rozuměl i někdo, kdo program nečetl.
 
 import csv
 from pathlib import Path

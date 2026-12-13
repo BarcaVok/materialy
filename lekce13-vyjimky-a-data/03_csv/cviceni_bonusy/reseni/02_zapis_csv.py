@@ -1,4 +1,4 @@
-# Řešení bonusu 1 – CSV
+# Řešení bonusu 2 – CSV
 # Tvoje řešení může vypadat jinak, a to je v pořádku.
 
 # Vedle programu leží vypis.csv a funkce nacti_vypis je hotová, jako

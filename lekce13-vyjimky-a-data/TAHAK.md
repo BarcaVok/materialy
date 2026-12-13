@@ -82,7 +82,26 @@ radky[0]["castka"]                          # '-412'   pozor, text!
 - Zápis: `csv.DictWriter(soubor, fieldnames=[...])`, `writeheader()`,
   `writerow(slovnik)`, soubor otevřený s `mode="w"` a `newline=""`.
 
-### Vlastní čtečka: obecné v rodiči, rozdílné v potomkovi
+## Co se s daty dělá pořád dokola
+
+```python
+castky = []                             # sloupec
+for radek in vypis:
+    castky.append(radek["castka"])
+
+vydaje = []                             # filtr
+for radek in vypis:
+    if radek["castka"] < 0:
+        vydaje.append(radek)
+
+skupiny = {}                            # skupiny: klíč → součet
+for radek in vydaje:
+    k = radek["kategorie"]
+    vydaj = -radek["castka"]            # výdaj jako kladné číslo
+    skupiny[k] = skupiny.get(k, 0) + vydaj
+```
+
+### Bonus: vlastní čtečka, obecné v rodiči, rozdílné v potomkovi
 
 ```python
 class CteckaCSV:
@@ -102,34 +121,6 @@ class CteckaVypisu(CteckaCSV):
 
 
 vypis = CteckaVypisu().nacti(slozka / "vypis.csv")
-```
-
-## Co se s daty dělá pořád dokola
-
-```python
-castky = []                             # sloupec
-for radek in vypis:
-    castky.append(radek["castka"])
-
-vydaje = []                             # filtr
-for radek in vypis:
-    if radek["castka"] < 0:
-        vydaje.append(radek)
-
-skupiny = {}                            # skupiny: klíč → součet
-for radek in vydaje:
-    k = radek["kategorie"]
-    vydaj = -radek["castka"]            # výdaj jako kladné číslo
-    skupiny[k] = skupiny.get(k, 0) + vydaj
-
-tabulka = {}                            # dva rozměry: měsíc → kategorie → součet
-for radek in vydaje:
-    mesic = radek["datum"][:7]
-    if mesic not in tabulka:
-        tabulka[mesic] = {}
-    k = radek["kategorie"]
-    vydaj = -radek["castka"]
-    tabulka[mesic][k] = tabulka[mesic].get(k, 0) + vydaj
 ```
 
 ## Časté chyby

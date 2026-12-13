@@ -7,7 +7,8 @@
 #
 #    Kolik šlo každý měsíc za výdaje a kolik průměrně stál jeden výdaj?
 #    Udělej si dva slovníky s klíčem měsíc: součet výdajů a jejich
-#    počet. Měsíc je datum[:7]. Průměr vypiš zaokrouhlený na celé koruny:
+#    počet. Měsíc je datum[:7], výřez z lekce 6. Průměr vypiš zaokrouhlený
+#    na celé koruny:
 #
 #      2026-01: 9 výdajů, celkem 20244 Kč, průměrně 2249 Kč
 #      2026-02: 10 výdajů, celkem 21327 Kč, průměrně 2133 Kč

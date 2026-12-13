@@ -29,7 +29,11 @@ print(obsah)
 # spadl.
 #
 # Odsazený blok drž krátký: přečti nebo zapiš, co potřebuješ, a se
-# zbytkem pracuj až pod ním. Obsah v proměnné obsah zůstane i po
-# zavření souboru.
+# zbytkem pracuj až pod ním.
+#
+# with, stejně jako if nebo for, nevytváří vlastní proměnné. Co do
+# proměnné uložíš v odsazeném bloku, platí i pod ním. Zavře se jen
+# soubor: soubor.read() by pod blokem skončilo chybou, obsah je ale
+# obyčejný text a ten zůstane.
 #
 # Od teď soubory otevírej jen s with.
