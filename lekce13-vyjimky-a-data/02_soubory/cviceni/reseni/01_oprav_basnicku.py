@@ -16,7 +16,7 @@
 from pathlib import Path
 
 # Chyba 1: open("basnicka.txt") hledá soubor ve složce, ze které se
-# program spouští, a to je kořen repozitáře.
+# program spouští, a to je celá složka s materiály, ne složka lekce.
 # FileNotFoundError: [Errno 2] No such file or directory: 'basnicka.txt'
 slozka = Path(__file__).parent
 

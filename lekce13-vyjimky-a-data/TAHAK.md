@@ -21,6 +21,16 @@ except ValueError:                  # jméno chyby z posledního řádku hlášk
 - Chytej jen chybu, kterou čekáš a víš, co s ní: vstup, soubor, data.
   Do `try` dávej jen řádky, které ji můžou vyvolat.
 
+```python
+for odpoved in odpovedi:
+    try:
+        pocet = int(odpoved)
+    except ValueError:
+        print(f"Přeskakuji {odpoved}.")
+        continue                    # bez continue by se přičetl pocet z minulého kola
+    celkem += pocet
+```
+
 ### Vyvolat chybu sama
 
 ```python
@@ -58,7 +68,8 @@ with open(slozka / "vystup.txt", mode="w", encoding="utf-8") as soubor:
 ```
 
 - `Path(__file__).parent` vždycky. Samotné `open("nakup.txt")` hledá
-  soubor ve složce, ze které se program spouští (kořen repozitáře).
+  soubor ve složce, ze které se program spouští (celá složka
+  s materiály, ne složka lekce).
 - `with` soubor na konci bloku zavře sám.
 - `mode="w"` soubor **nejdřív vymaže**. `mode="a"` přidává na konec.
 - `encoding="utf-8"` vždycky, jinak se na Windows rozbijí háčky.
@@ -101,28 +112,6 @@ for radek in vydaje:
     skupiny[k] = skupiny.get(k, 0) + vydaj
 ```
 
-### Bonus: vlastní čtečka, obecné v rodiči, rozdílné v potomkovi
-
-```python
-class CteckaCSV:
-    def nacti(self, cesta):
-        ...                                 # otevře soubor, projde řádky
-        uklizeny = self.uklid(radek)        # Python hledá uklid od třídy objektu
-        ...                                 # None = vynech, ValueError = ohlas a přeskoč
-
-    def uklid(self, radek):
-        return radek
-
-
-class CteckaVypisu(CteckaCSV):
-    def uklid(self, radek):                 # přepíše jen úklid
-        radek["castka"] = int(radek["castka"])
-        return radek
-
-
-vypis = CteckaVypisu().nacti(slozka / "vypis.csv")
-```
-
 ## Časté chyby
 
 | Hláška | Co se většinou stalo |
@@ -134,4 +123,5 @@ vypis = CteckaVypisu().nacti(slozka / "vypis.csv")
 | `KeyError: 'castka'` | překlep v názvu sloupce, nebo soubor má jiný oddělovač (`;`) |
 | prázdné řádky mezi řádky výpisu | chybí `strip()` u řádků ze souboru |
 | program „funguje“, ale vypisuje nesmysl | `except` bez jména chyby schoval chybu v programu |
+| špatná hodnota se ohlásí, ale stejně se započítá | v `except` chybí `continue`, proměnná zůstala z minulého kola |
 | soubor je po spuštění prázdný nebo kratší | `mode="w"` ho vymazal, chtěla jsi `mode="a"` |

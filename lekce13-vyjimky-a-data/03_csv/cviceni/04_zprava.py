@@ -7,7 +7,7 @@
 #
 #    Spočítej příjmy, výdaje a výdaje podle kategorií a zapiš je jako
 #    zprávu do souboru zprava.txt vedle programu. Zápis do souboru znáš
-#    ze souboru 04_zapis.py ve složce o souborech: mode="w" a print
+#    ze souboru 03_zapis.py ve složce o souborech: mode="w" a print
 #    s file=soubor. print(file=soubor) bez textu zapíše prázdný řádek.
 #
 #    Na obrazovku vypiš jen:

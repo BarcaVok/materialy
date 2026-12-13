@@ -5,8 +5,8 @@
 #    nacti_vypis je hotová a dva řádky o přeskočených částkách vypíše
 #    sama. Výdaje jsou záporné, příjmy kladné.
 #
-#    Spočítej, kolik bylo příjmů a kolik výdajů, a kolik dohromady
-#    dělají. Výdaje vypiš jako kladné číslo:
+#    Spočítej příjmy a výdaje: kolik jich bylo a kolik dělají
+#    dohromady. Výdaje vypiš jako kladné číslo:
 #
 #      Příjmy: 4×, celkem 116400 Kč
 #      Výdaje: 30×, celkem 63841 Kč

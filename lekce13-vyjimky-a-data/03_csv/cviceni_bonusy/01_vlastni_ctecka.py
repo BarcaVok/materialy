@@ -21,7 +21,13 @@
 #
 #    1. Napiš potomka CteckaVypisu, který přepíše jen uklid: převede
 #       částku na číslo a rozbitou částku odmítne raise ValueError.
-#       Ověř, že načte stejných 34 řádků jako nacti_vypis.
+#       Hlášku chyby rodič vypíše za slovo Přeskakuji, tak do ní dej
+#       datum, popis a částku. Ověř, že výsledek je stejný jako
+#       u nacti_vypis:
+#
+#         Přeskakuji 2026-01-30 Albert: ''
+#         Přeskakuji 2026-03-25 Kino Aero: 'abc'
+#         34
 #
 #    2. Vymysli dalšího potomka podle sebe a polož s ním datům otázku.
 #       Třeba čtečku jen výdajů (u příjmu vrátí None), nebo čtečku, která
@@ -47,10 +53,11 @@ class CteckaCSV:
         for radek in radky:
             try:
                 uklizeny = self.uklid(radek)
-                if uklizeny is not None:
-                    vysledek.append(uklizeny)
             except ValueError as chyba:
                 print(f"Přeskakuji {chyba}")
+                continue
+            if uklizeny is not None:
+                vysledek.append(uklizeny)
         return vysledek
 
     def uklid(self, radek):

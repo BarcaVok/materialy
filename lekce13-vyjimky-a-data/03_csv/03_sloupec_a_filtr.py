@@ -54,8 +54,10 @@ print(len(vydaje))          # 30
 # víš, kdy byl a za co.
 
 
-# Největší výdaj je ten nejvíc záporný. Hledá se stejně jako vítězná
-# písnička v lekci 9, jen si pamatuješ celý řádek:
+# Největší výdaj je ten nejvíc záporný. Hledá se podobně jako vítězná
+# písnička v lekci 9, jen si pamatuješ celý řádek. Tam se začínalo
+# s None, tady rovnou s prvním výdajem: je to skutečný řádek, se kterým
+# jde porovnávat, a cyklus ho vymění, až najde větší výdaj:
 nejvetsi = vydaje[0]
 for radek in vydaje:
     if radek["castka"] < nejvetsi["castka"]:

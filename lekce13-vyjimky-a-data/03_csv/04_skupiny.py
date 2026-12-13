@@ -31,8 +31,8 @@ vypis = nacti_vypis(slozka / "vypis.csv")
 
 
 # Kolik padlo za jídlo, kolik za bydlení? To je počítání po skupinách
-# z lekce 9. Klíč je kategorie, hodnota součet. Částky obracím na kladné,
-# ať se s výdaji líp počítá:
+# z lekce 9. Klíč je kategorie, hodnota součet. Minus před částkou
+# obrátí výdaj na kladné číslo, ať se líp sčítá:
 podle_kategorie = {}
 for radek in vypis:
     if radek["castka"] < 0:
@@ -42,6 +42,8 @@ for radek in vypis:
 
 print(podle_kategorie)
 # {'jídlo': 9801, 'bydlení': 49200, 'doprava': 2250, 'zábava': 2590}
+#
+# (Ukazuje to obrázek z_radku_skupiny.png.)
 
 
 # Stejně spočítáš, kolik výdajů v každé kategorii bylo, a z obou
@@ -71,5 +73,3 @@ for kategorie, soucet in podle_kategorie.items():
 # zábava: █ 2590 Kč
 
 # Text krát číslo zopakuje text, to znáš z lekce 1.
-#
-# (Ukazuje to obrázek z_radku_skupiny.png.)

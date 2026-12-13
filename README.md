@@ -32,9 +32,6 @@ přidávají, ty starší zůstávají beze změny.
 | 12 | `lekce12-tridy-dedicnost/` | dědičnost, přepsání metody, `super()`, polymorfismus, objekt v objektu |
 | 13 | `lekce13-vyjimky-a-data/` | výjimky (`try`, `except`, `raise`), soubory, CSV a práce s daty |
 
-
-Další lekce přibývají v průběhu kurzu.
-
 ## Workshopy
 
 Materiály k workshopům jsou v samostatných repozitářích:

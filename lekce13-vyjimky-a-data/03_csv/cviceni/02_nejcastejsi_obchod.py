@@ -7,7 +7,7 @@
 #
 #    Za co platíš nejčastěji? Spočítej u výdajů, kolikrát se objevil
 #    každý popis, a najdi ten nejčastější. Vypiš, kolikrát tam byl
-#    a kolik tam celkem nechal:
+#    a kolik jsi tam celkem nechala:
 #
 #      Nejčastěji: Albert, 6×, celkem 2753 Kč
 #

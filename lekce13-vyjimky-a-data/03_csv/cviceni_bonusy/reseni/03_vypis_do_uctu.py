@@ -41,9 +41,6 @@ def nacti_vypis(cesta):
     return vypis
 
 
-vypis = nacti_vypis(slozka / "vypis.csv")
-
-
 class Ucet:
     def __init__(self, majitel, zustatek=0):
         self.majitel = majitel
@@ -66,6 +63,9 @@ class Ucet:
             return False
         self.zustatek -= castka
         return True
+
+
+vypis = nacti_vypis(slozka / "vypis.csv")
 
 ucet = Ucet("Já", 15000)
 

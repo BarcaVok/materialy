@@ -42,6 +42,14 @@ print(radky[0])
 print(radky[0]["popis"])    # Albert
 print(radky[1]["castka"])   # -14500
 
+# Jedna hodnota ve výpisu čárku obsahuje, a tak je v uvozovkách:
+#
+#     2026-03-16,"Elektřina, vrácení přeplatku",příjem,2400
+#
+# split(",") by z ní udělal dvě hodnoty a řádek by měl o sloupec víc.
+# DictReader uvozovky pozná a popis vrátí celý, bez uvozovek:
+print(radky[29]["popis"])   # Elektřina, vrácení přeplatku
+
 # Seznam slovníků znáš z lekce 9, byl to seznam záznamů. Všechno, co
 # jsi s ním dělala, teď jde dělat se skutečnými daty:
 for radek in radky[:3]:

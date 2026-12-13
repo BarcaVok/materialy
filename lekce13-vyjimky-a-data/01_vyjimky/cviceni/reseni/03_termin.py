@@ -11,7 +11,11 @@
 #    Pak napiš funkci z_textu(text), která z textu "9:30" udělá Termin.
 #    Text rozděl metodou split(":"). Když nevyjdou přesně dvě části,
 #    vyvolej ValueError. Obě části převeď na int. Když převod spadne,
-#    chyť ho a vyvolej ValueError s vlastní, českou hláškou.
+#    chyť ho a vyvolej ValueError s vlastní, českou hláškou. raise jde
+#    napsat i dovnitř except. Když takovou chybu nikdo nechytí, Python
+#    vypíše obě hlášky, anglickou i tvou, a mezi ně napíše During
+#    handling of the above exception, another exception occurred.
+#    Platí ta poslední.
 #
 #    Nakonec projdi seznam časů níž. Platné vypiš, u neplatných vypiš
 #    důvod. Program nesmí spadnout:

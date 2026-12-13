@@ -7,7 +7,7 @@
 #
 #    Za co platíš nejčastěji? Spočítej u výdajů, kolikrát se objevil
 #    každý popis, a najdi ten nejčastější. Vypiš, kolikrát tam byl
-#    a kolik tam celkem nechal:
+#    a kolik jsi tam celkem nechala:
 #
 #      Nejčastěji: Albert, 6×, celkem 2753 Kč
 #
@@ -52,7 +52,7 @@ for popis, pocet in pocty.items():
 
 celkem = 0
 for radek in vypis:
-    if radek["popis"] == nejcastejsi:
+    if radek["popis"] == nejcastejsi and radek["castka"] < 0:
         vydaj = -radek["castka"]
         celkem += vydaj
 

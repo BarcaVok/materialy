@@ -36,6 +36,8 @@ try:
 except ValueError:
     print(f"{odpoved} není číslo.")
 
+# (Ukazuje to obrázek try_except.png.)
+
 
 # Doteď jsi vstup kontrolovala metodou isdigit z lekce 6. Ta ale
 # odpoví jen na otázku „jsou tu samé číslice?“. Některá čísla číslicemi
