@@ -30,9 +30,7 @@ přidávají, ty starší zůstávají beze změny.
 | 10 | `lekce10-procvicovani/` | seznam seznamů, projekty Kino a Násobilka |
 | 11 | `lekce11-tridy/` | třída a instance, `__init__`, metody a `self`, `__str__`, zapouzdření |
 | 12 | `lekce12-tridy-dedicnost/` | dědičnost, přepsání metody, `super()`, polymorfismus, objekt v objektu |
-
-
-Další lekce přibývají v průběhu kurzu.
+| 13 | `lekce13-vyjimky-a-data/` | výjimky (`try`, `except`, `raise`), soubory, CSV a práce s daty |
 
 ## Workshopy
 
